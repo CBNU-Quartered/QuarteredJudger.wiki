@@ -1,0 +1,1 @@
+© 2020 Seansin & Coogie (ChungBuk National University of Software Engineering)
